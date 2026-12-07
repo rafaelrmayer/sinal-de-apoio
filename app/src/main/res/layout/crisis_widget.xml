@@ -1,0 +1,5 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/help" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#223F43"
+    android:gravity="center" android:padding="8dp" android:text="Preciso de ajuda"
+    android:textColor="#F0F7F6" android:textSize="18sp" android:textStyle="bold"/>
