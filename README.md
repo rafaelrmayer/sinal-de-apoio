@@ -1,10 +1,16 @@
 # Sinal de Apoio · protótipo Android 0.1
 
+O **Sinal de Apoio** é um aplicativo de acessibilidade para pedir ajuda durante uma sobrecarga sensorial, quando falar ou navegar pelo celular pode ser difícil.
+
 Um toque em **Preciso de ajuda** abre o cartão de comunicação. O app também abre direto no cartão pelo ícone **Sinal de Apoio**.
 
 - Cartão com três instruções, leitura com voz local pt-BR, guia de respiração de 4 s e 6 s, vibração opcional e ruído marrom incluído no app.
 - Som e vibração começam desativados. A tela oferece a opção de iniciar o som automaticamente em aberturas futuras. O som pausa durante a leitura e para quando se sai da tela.
 - Este protótipo funciona com dados locais. O escopo desta versão é o cartão, os recursos de regulação e o acionamento pelo widget.
+
+**Status:** protótipo Android compilado. A abertura do cartão pelo widget antes do PIN está em validação em aparelho real.
+
+[Baixar o APK de teste no GitHub Actions](https://github.com/rafaelrmayer/sinal-de-apoio/actions/runs/47901200539)
 
 ## Compilar
 
